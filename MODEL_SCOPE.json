@@ -1,0 +1,7 @@
+{
+  "artifact_scope": "metric_tuning",
+  "is_original_model": false,
+  "eligible_as_default_model": false,
+  "scope_applies_to_descendants": true,
+  "description": "E4 fixed-budget full-data replication (metric-tuning variant / 指标调参变体). Code and configuration release; model weights are separate assets."
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "mwm-e4-agent-training-v1",
+  "artifact_scope": "metric_tuning",
+  "predictor_checkpoint": "../checkpoints/predictor.pt",
+  "codec_checkpoint": "../checkpoints/codec.pt",
+  "data_config": "data.json",
+  "seed": 7,
+  "threads": 4,
+  "policy": {"hidden_dim": 128},
+  "calibration": {
+    "updates": 200,
+    "batch_size": 4,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "latent_weight": 1.0,
+    "control_weight": 1.0
+  },
+  "behavior_cloning": {
+    "updates": 500,
+    "batch_size": 16,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "clip": 1.0
+  },
+  "actor_critic": {
+    "updates": 200,
+    "batch_size": 4,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "lr": 0.0001,
+    "value_lr": 0.0003,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "horizon": 2,
+    "discount": 0.99,
+    "behavior_kl_weight": 0.1,
+    "value_weight": 0.5,
+    "use_bhc": true
+  },
+  "goals": {"coordinate_probability": 0.5},
+  "reward": {
+    "density_scale": 1.0,
+    "tempo_scale": 0.05,
+    "offtarget_weight": 0.25,
+    "action_weight": 0.01,
+    "activity_threshold": 0.5,
+    "track_fraction_threshold": 0.005
+  },
+  "evaluation": {
+    "windows": 16,
+    "phrases": 2,
+    "candidates": 4,
+    "horizon": 2,
+    "discount": 0.99,
+    "use_bhc": true,
+    "goals": [
+      {"density_delta": 0.5},
+      {"density_delta": -0.5},
+      {"instruments": {"drums": "hold"}}
+    ]
+  },
+  "inference": {
+    "phrases": 4,
+    "candidates": 4,
+    "horizon": 2,
+    "discount": 0.99,
+    "use_bhc": true,
+    "seed": 7
+  }
+}

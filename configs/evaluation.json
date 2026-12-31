@@ -1,0 +1,50 @@
+{
+  "schema": "music-world-model-objective-v1",
+  "threshold": 0.5,
+  "steps_per_bar": 16,
+  "terminal_bars": 8,
+  "epsilon": 1e-08,
+  "histogram_smoothing": 1e-08,
+  "jsd_log_base": 2,
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 0,
+  "role_mapping_source": "music_world_model.representations.schema.CANONICAL_TRACKS",
+  "percussion_roles": [
+    "drums"
+  ],
+  "harmonic_roles": [
+    "melody",
+    "bass",
+    "chords",
+    "accompaniment",
+    "other"
+  ],
+  "main_metrics": [
+    "rbde",
+    "rhythm_jsd",
+    "chroma_jsd",
+    "role_structure_error",
+    "tsse"
+  ],
+  "metric_direction": "lower_is_better",
+  "rbde": "equal mean of all canonical role activity-density absolute log ratios; no clipping",
+  "distribution_empty_policy": "both empty: zero distance and explicit flag; one empty: JSD=1; never invent uniform mass",
+  "histogram_smoothing_policy": "add epsilon to raw counts only for nonempty-vs-nonempty comparisons, then normalize",
+  "role_structure": "activity-weighted 128-bin pitch-distribution pair JSD matrix, diagonal zero; normalized Frobenius error",
+  "bar_features": [
+    "chroma_12",
+    "rhythm_16",
+    "role_onset_density_6",
+    "role_activity_density_6",
+    "mean_polyphony_1"
+  ],
+  "feature_normalization": "each block independently L1 normalized; zero stays zero; scalar polyphony becomes activity-presence indicator",
+  "ssm_empty_policy": "both zero feature vectors: cosine=1; exactly one zero: cosine=0; diagonal=1",
+  "tsse": "upper triangle excluding diagonal normalized L2 error; no clipping; fewer than 2 bars undefined",
+  "scalar_aggregation": "sample within window, window within song, equal mean across songs",
+  "event_aggregation": "sample counts within window, sum window counts within song, global TP/FP/FN",
+  "trajectory_scope": "Terminal 8-bar phrase and cumulative trajectory at horizons 1, 2, 4.",
+  "figure_window_selection": "first window in the frozen ordered validation IDs, before inspecting results",
+  "action_adherence": "separate intervention benchmark; disabled pending semantic audit",
+  "composite_score": false
+}
