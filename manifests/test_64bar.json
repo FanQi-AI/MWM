@@ -1,0 +1,9514 @@
+{
+  "schema": "music-world-model-windows",
+  "split": "test",
+  "horizon_phrases": 8,
+  "prefix_bars": 48,
+  "song_count": 44,
+  "window_count": 396,
+  "windows": [
+    {
+      "sample_id": "Track01877::49",
+      "song_id": "Track01877",
+      "split": "test",
+      "shard": "Track01877.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01877::50",
+      "song_id": "Track01877",
+      "split": "test",
+      "shard": "Track01877.npz",
+      "context_bars": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42
+      ],
+      "target_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106
+      ]
+    },
+    {
+      "sample_id": "Track01880::48",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01880::49",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01880::56",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01880::57",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01880::64",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01880::65",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01880::72",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01880::73",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01880::80",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01880::81",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01880::88",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01880::89",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01880::96",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01880::97",
+      "song_id": "Track01880",
+      "split": "test",
+      "shard": "Track01880.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01881::48",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01881::49",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01881::56",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01881::57",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01881::64",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01881::65",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01881::72",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01881::73",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01881::80",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01881::81",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01881::88",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01881::89",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01881::96",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01881::97",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01881::104",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track01881::105",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track01881::112",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "target_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168
+      ]
+    },
+    {
+      "sample_id": "Track01881::113",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ],
+      "target_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169
+      ]
+    },
+    {
+      "sample_id": "Track01881::120",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ],
+      "target_bars": [
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176
+      ]
+    },
+    {
+      "sample_id": "Track01881::121",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ],
+      "target_bars": [
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177
+      ]
+    },
+    {
+      "sample_id": "Track01881::128",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ],
+      "target_bars": [
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184
+      ]
+    },
+    {
+      "sample_id": "Track01881::129",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ],
+      "target_bars": [
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185
+      ]
+    },
+    {
+      "sample_id": "Track01881::136",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ],
+      "target_bars": [
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192
+      ]
+    },
+    {
+      "sample_id": "Track01881::137",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ],
+      "target_bars": [
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193
+      ]
+    },
+    {
+      "sample_id": "Track01881::144",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ],
+      "target_bars": [
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200
+      ]
+    },
+    {
+      "sample_id": "Track01881::145",
+      "song_id": "Track01881",
+      "split": "test",
+      "shard": "Track01881.npz",
+      "context_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ],
+      "target_bars": [
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193,
+        201
+      ]
+    },
+    {
+      "sample_id": "Track01887::48",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01887::49",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01887::56",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01887::57",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01887::64",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01887::65",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01887::72",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01887::73",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01887::80",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01887::81",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01887::88",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01887::89",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01887::96",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01887::97",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01887::104",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track01887::105",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track01887::112",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "target_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168
+      ]
+    },
+    {
+      "sample_id": "Track01887::113",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ],
+      "target_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169
+      ]
+    },
+    {
+      "sample_id": "Track01887::120",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ],
+      "target_bars": [
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176
+      ]
+    },
+    {
+      "sample_id": "Track01887::121",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ],
+      "target_bars": [
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177
+      ]
+    },
+    {
+      "sample_id": "Track01887::128",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ],
+      "target_bars": [
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184
+      ]
+    },
+    {
+      "sample_id": "Track01887::129",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ],
+      "target_bars": [
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185
+      ]
+    },
+    {
+      "sample_id": "Track01887::136",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ],
+      "target_bars": [
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192
+      ]
+    },
+    {
+      "sample_id": "Track01887::137",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ],
+      "target_bars": [
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193
+      ]
+    },
+    {
+      "sample_id": "Track01887::144",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ],
+      "target_bars": [
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200
+      ]
+    },
+    {
+      "sample_id": "Track01887::145",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ],
+      "target_bars": [
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193,
+        201
+      ]
+    },
+    {
+      "sample_id": "Track01887::152",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ],
+      "target_bars": [
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200,
+        208
+      ]
+    },
+    {
+      "sample_id": "Track01887::153",
+      "song_id": "Track01887",
+      "split": "test",
+      "shard": "Track01887.npz",
+      "context_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ],
+      "target_bars": [
+        153,
+        161,
+        169,
+        177,
+        185,
+        193,
+        201,
+        209
+      ]
+    },
+    {
+      "sample_id": "Track01889::48",
+      "song_id": "Track01889",
+      "split": "test",
+      "shard": "Track01889.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01889::49",
+      "song_id": "Track01889",
+      "split": "test",
+      "shard": "Track01889.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01904::48",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01904::49",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01904::56",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01904::57",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01904::64",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01904::65",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01904::72",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01904::73",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01904::80",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01904::81",
+      "song_id": "Track01904",
+      "split": "test",
+      "shard": "Track01904.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01906::48",
+      "song_id": "Track01906",
+      "split": "test",
+      "shard": "Track01906.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01906::49",
+      "song_id": "Track01906",
+      "split": "test",
+      "shard": "Track01906.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01906::56",
+      "song_id": "Track01906",
+      "split": "test",
+      "shard": "Track01906.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01906::57",
+      "song_id": "Track01906",
+      "split": "test",
+      "shard": "Track01906.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01913::48",
+      "song_id": "Track01913",
+      "split": "test",
+      "shard": "Track01913.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01913::49",
+      "song_id": "Track01913",
+      "split": "test",
+      "shard": "Track01913.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01913::56",
+      "song_id": "Track01913",
+      "split": "test",
+      "shard": "Track01913.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01913::57",
+      "song_id": "Track01913",
+      "split": "test",
+      "shard": "Track01913.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01935::48",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01935::49",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01935::56",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01935::57",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01935::64",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01935::65",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01935::72",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01935::73",
+      "song_id": "Track01935",
+      "split": "test",
+      "shard": "Track01935.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01936::48",
+      "song_id": "Track01936",
+      "split": "test",
+      "shard": "Track01936.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01936::49",
+      "song_id": "Track01936",
+      "split": "test",
+      "shard": "Track01936.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01936::56",
+      "song_id": "Track01936",
+      "split": "test",
+      "shard": "Track01936.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01936::57",
+      "song_id": "Track01936",
+      "split": "test",
+      "shard": "Track01936.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01943::48",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01943::49",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01943::56",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01943::57",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01943::64",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01943::65",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01943::72",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01943::73",
+      "song_id": "Track01943",
+      "split": "test",
+      "shard": "Track01943.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01962::48",
+      "song_id": "Track01962",
+      "split": "test",
+      "shard": "Track01962.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01962::49",
+      "song_id": "Track01962",
+      "split": "test",
+      "shard": "Track01962.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01962::56",
+      "song_id": "Track01962",
+      "split": "test",
+      "shard": "Track01962.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01962::57",
+      "song_id": "Track01962",
+      "split": "test",
+      "shard": "Track01962.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01962::64",
+      "song_id": "Track01962",
+      "split": "test",
+      "shard": "Track01962.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01963::49",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01963::50",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42
+      ],
+      "target_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106
+      ]
+    },
+    {
+      "sample_id": "Track01963::57",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01963::58",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        10,
+        18,
+        26,
+        34,
+        42,
+        50
+      ],
+      "target_bars": [
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114
+      ]
+    },
+    {
+      "sample_id": "Track01963::65",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01963::66",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        18,
+        26,
+        34,
+        42,
+        50,
+        58
+      ],
+      "target_bars": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122
+      ]
+    },
+    {
+      "sample_id": "Track01963::73",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01963::74",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        26,
+        34,
+        42,
+        50,
+        58,
+        66
+      ],
+      "target_bars": [
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130
+      ]
+    },
+    {
+      "sample_id": "Track01963::81",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01963::82",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        34,
+        42,
+        50,
+        58,
+        66,
+        74
+      ],
+      "target_bars": [
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130,
+        138
+      ]
+    },
+    {
+      "sample_id": "Track01963::89",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01963::90",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        42,
+        50,
+        58,
+        66,
+        74,
+        82
+      ],
+      "target_bars": [
+        90,
+        98,
+        106,
+        114,
+        122,
+        130,
+        138,
+        146
+      ]
+    },
+    {
+      "sample_id": "Track01963::97",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01963::98",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90
+      ],
+      "target_bars": [
+        98,
+        106,
+        114,
+        122,
+        130,
+        138,
+        146,
+        154
+      ]
+    },
+    {
+      "sample_id": "Track01963::105",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track01963::106",
+      "song_id": "Track01963",
+      "split": "test",
+      "shard": "Track01963.npz",
+      "context_bars": [
+        58,
+        66,
+        74,
+        82,
+        90,
+        98
+      ],
+      "target_bars": [
+        106,
+        114,
+        122,
+        130,
+        138,
+        146,
+        154,
+        162
+      ]
+    },
+    {
+      "sample_id": "Track01968::48",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01968::49",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01968::56",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01968::57",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01968::64",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01968::65",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01968::72",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01968::73",
+      "song_id": "Track01968",
+      "split": "test",
+      "shard": "Track01968.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01972::48",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01972::49",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01972::56",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01972::57",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01972::64",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01972::65",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01972::72",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01972::73",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01972::80",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01972::81",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01972::88",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01972::89",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01972::96",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01972::97",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01972::104",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track01972::105",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track01972::112",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "target_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168
+      ]
+    },
+    {
+      "sample_id": "Track01972::113",
+      "song_id": "Track01972",
+      "split": "test",
+      "shard": "Track01972.npz",
+      "context_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ],
+      "target_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169
+      ]
+    },
+    {
+      "sample_id": "Track01978::48",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01978::49",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01978::56",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01978::57",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01978::64",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track01978::65",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01978::72",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track01978::73",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01978::80",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track01978::81",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track01978::88",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01978::89",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01978::96",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01978::97",
+      "song_id": "Track01978",
+      "split": "test",
+      "shard": "Track01978.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01985::48",
+      "song_id": "Track01985",
+      "split": "test",
+      "shard": "Track01985.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01985::49",
+      "song_id": "Track01985",
+      "split": "test",
+      "shard": "Track01985.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01985::56",
+      "song_id": "Track01985",
+      "split": "test",
+      "shard": "Track01985.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01985::57",
+      "song_id": "Track01985",
+      "split": "test",
+      "shard": "Track01985.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01987::49",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01987::50",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42
+      ],
+      "target_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106
+      ]
+    },
+    {
+      "sample_id": "Track01987::57",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track01987::58",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        10,
+        18,
+        26,
+        34,
+        42,
+        50
+      ],
+      "target_bars": [
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114
+      ]
+    },
+    {
+      "sample_id": "Track01987::65",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track01987::66",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        18,
+        26,
+        34,
+        42,
+        50,
+        58
+      ],
+      "target_bars": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122
+      ]
+    },
+    {
+      "sample_id": "Track01987::73",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track01987::74",
+      "song_id": "Track01987",
+      "split": "test",
+      "shard": "Track01987.npz",
+      "context_bars": [
+        26,
+        34,
+        42,
+        50,
+        58,
+        66
+      ],
+      "target_bars": [
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130
+      ]
+    },
+    {
+      "sample_id": "Track01990::88",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track01990::89",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track01990::96",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track01990::97",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track01990::104",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track01990::105",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track01990::112",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "target_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168
+      ]
+    },
+    {
+      "sample_id": "Track01990::113",
+      "song_id": "Track01990",
+      "split": "test",
+      "shard": "Track01990.npz",
+      "context_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ],
+      "target_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169
+      ]
+    },
+    {
+      "sample_id": "Track01995::48",
+      "song_id": "Track01995",
+      "split": "test",
+      "shard": "Track01995.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track01995::49",
+      "song_id": "Track01995",
+      "split": "test",
+      "shard": "Track01995.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track01995::56",
+      "song_id": "Track01995",
+      "split": "test",
+      "shard": "Track01995.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track01997::48",
+      "song_id": "Track01997",
+      "split": "test",
+      "shard": "Track01997.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02007::48",
+      "song_id": "Track02007",
+      "split": "test",
+      "shard": "Track02007.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02007::49",
+      "song_id": "Track02007",
+      "split": "test",
+      "shard": "Track02007.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02010::48",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02010::49",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02010::56",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02010::57",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02010::64",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02010::65",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02010::72",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02010::73",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02010::80",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02010::81",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02010::88",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02010::89",
+      "song_id": "Track02010",
+      "split": "test",
+      "shard": "Track02010.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track02013::48",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02013::49",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02013::56",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02013::57",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02013::64",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02013::65",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02013::72",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02013::73",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02013::80",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02013::81",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02013::88",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02013::89",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track02013::96",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track02013::97",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track02013::104",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track02013::105",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track02013::112",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "target_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168
+      ]
+    },
+    {
+      "sample_id": "Track02013::113",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ],
+      "target_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169
+      ]
+    },
+    {
+      "sample_id": "Track02013::120",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ],
+      "target_bars": [
+        120,
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176
+      ]
+    },
+    {
+      "sample_id": "Track02013::121",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ],
+      "target_bars": [
+        121,
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177
+      ]
+    },
+    {
+      "sample_id": "Track02013::128",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ],
+      "target_bars": [
+        128,
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184
+      ]
+    },
+    {
+      "sample_id": "Track02013::129",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ],
+      "target_bars": [
+        129,
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185
+      ]
+    },
+    {
+      "sample_id": "Track02013::136",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ],
+      "target_bars": [
+        136,
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192
+      ]
+    },
+    {
+      "sample_id": "Track02013::137",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ],
+      "target_bars": [
+        137,
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193
+      ]
+    },
+    {
+      "sample_id": "Track02013::144",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ],
+      "target_bars": [
+        144,
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200
+      ]
+    },
+    {
+      "sample_id": "Track02013::145",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ],
+      "target_bars": [
+        145,
+        153,
+        161,
+        169,
+        177,
+        185,
+        193,
+        201
+      ]
+    },
+    {
+      "sample_id": "Track02013::152",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ],
+      "target_bars": [
+        152,
+        160,
+        168,
+        176,
+        184,
+        192,
+        200,
+        208
+      ]
+    },
+    {
+      "sample_id": "Track02013::153",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ],
+      "target_bars": [
+        153,
+        161,
+        169,
+        177,
+        185,
+        193,
+        201,
+        209
+      ]
+    },
+    {
+      "sample_id": "Track02013::160",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ],
+      "target_bars": [
+        160,
+        168,
+        176,
+        184,
+        192,
+        200,
+        208,
+        216
+      ]
+    },
+    {
+      "sample_id": "Track02013::161",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ],
+      "target_bars": [
+        161,
+        169,
+        177,
+        185,
+        193,
+        201,
+        209,
+        217
+      ]
+    },
+    {
+      "sample_id": "Track02013::168",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ],
+      "target_bars": [
+        168,
+        176,
+        184,
+        192,
+        200,
+        208,
+        216,
+        224
+      ]
+    },
+    {
+      "sample_id": "Track02013::169",
+      "song_id": "Track02013",
+      "split": "test",
+      "shard": "Track02013.npz",
+      "context_bars": [
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ],
+      "target_bars": [
+        169,
+        177,
+        185,
+        193,
+        201,
+        209,
+        217,
+        225
+      ]
+    },
+    {
+      "sample_id": "Track02016::48",
+      "song_id": "Track02016",
+      "split": "test",
+      "shard": "Track02016.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02016::49",
+      "song_id": "Track02016",
+      "split": "test",
+      "shard": "Track02016.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02017::48",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02017::49",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02017::56",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02017::57",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02017::64",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02017::65",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02017::72",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02017::73",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02017::80",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02017::81",
+      "song_id": "Track02017",
+      "split": "test",
+      "shard": "Track02017.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02018::49",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02018::50",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42
+      ],
+      "target_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106
+      ]
+    },
+    {
+      "sample_id": "Track02018::57",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02018::58",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        10,
+        18,
+        26,
+        34,
+        42,
+        50
+      ],
+      "target_bars": [
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114
+      ]
+    },
+    {
+      "sample_id": "Track02018::65",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02018::66",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        18,
+        26,
+        34,
+        42,
+        50,
+        58
+      ],
+      "target_bars": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122
+      ]
+    },
+    {
+      "sample_id": "Track02018::73",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02018::74",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        26,
+        34,
+        42,
+        50,
+        58,
+        66
+      ],
+      "target_bars": [
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130
+      ]
+    },
+    {
+      "sample_id": "Track02018::81",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02018::82",
+      "song_id": "Track02018",
+      "split": "test",
+      "shard": "Track02018.npz",
+      "context_bars": [
+        34,
+        42,
+        50,
+        58,
+        66,
+        74
+      ],
+      "target_bars": [
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130,
+        138
+      ]
+    },
+    {
+      "sample_id": "Track02023::48",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02023::49",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02023::56",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02023::57",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02023::64",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02023::65",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02023::72",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02023::73",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02023::80",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02023::81",
+      "song_id": "Track02023",
+      "split": "test",
+      "shard": "Track02023.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02030::48",
+      "song_id": "Track02030",
+      "split": "test",
+      "shard": "Track02030.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02030::49",
+      "song_id": "Track02030",
+      "split": "test",
+      "shard": "Track02030.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02030::56",
+      "song_id": "Track02030",
+      "split": "test",
+      "shard": "Track02030.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02030::57",
+      "song_id": "Track02030",
+      "split": "test",
+      "shard": "Track02030.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02031::48",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02031::49",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02031::56",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02031::57",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02031::64",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02031::65",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02031::72",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02031::73",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02031::80",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02031::81",
+      "song_id": "Track02031",
+      "split": "test",
+      "shard": "Track02031.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02037::48",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02037::49",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02037::56",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02037::57",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02037::64",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02037::65",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02037::72",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02037::73",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02037::80",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02037::81",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02037::88",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02037::89",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track02037::96",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track02037::97",
+      "song_id": "Track02037",
+      "split": "test",
+      "shard": "Track02037.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track02038::48",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02038::49",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02038::56",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02038::57",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02038::64",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02038::65",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02038::72",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02038::73",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02038::80",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02038::81",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02038::88",
+      "song_id": "Track02038",
+      "split": "test",
+      "shard": "Track02038.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02042::48",
+      "song_id": "Track02042",
+      "split": "test",
+      "shard": "Track02042.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02042::49",
+      "song_id": "Track02042",
+      "split": "test",
+      "shard": "Track02042.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02042::56",
+      "song_id": "Track02042",
+      "split": "test",
+      "shard": "Track02042.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02042::57",
+      "song_id": "Track02042",
+      "split": "test",
+      "shard": "Track02042.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02044::48",
+      "song_id": "Track02044",
+      "split": "test",
+      "shard": "Track02044.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02044::49",
+      "song_id": "Track02044",
+      "split": "test",
+      "shard": "Track02044.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02047::48",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02047::49",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02047::56",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02047::57",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02047::64",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02047::65",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02047::72",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02047::73",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02047::80",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02047::81",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02047::88",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02047::89",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track02047::96",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track02047::97",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track02047::104",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96
+      ],
+      "target_bars": [
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152,
+        160
+      ]
+    },
+    {
+      "sample_id": "Track02047::105",
+      "song_id": "Track02047",
+      "split": "test",
+      "shard": "Track02047.npz",
+      "context_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97
+      ],
+      "target_bars": [
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153,
+        161
+      ]
+    },
+    {
+      "sample_id": "Track02050::48",
+      "song_id": "Track02050",
+      "split": "test",
+      "shard": "Track02050.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02053::48",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02053::49",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02053::56",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02053::57",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02053::64",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02053::65",
+      "song_id": "Track02053",
+      "split": "test",
+      "shard": "Track02053.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02054::48",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02054::49",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02054::56",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02054::57",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02054::64",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02054::65",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02054::72",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02054::73",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02054::80",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02054::81",
+      "song_id": "Track02054",
+      "split": "test",
+      "shard": "Track02054.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02064::48",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02064::49",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02064::56",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02064::57",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02064::64",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02064::65",
+      "song_id": "Track02064",
+      "split": "test",
+      "shard": "Track02064.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02069::48",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02069::49",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02069::56",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02069::57",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02069::64",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02069::65",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02069::72",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02069::73",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02069::80",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02069::81",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02069::88",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80
+      ],
+      "target_bars": [
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ]
+    },
+    {
+      "sample_id": "Track02069::89",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        41,
+        49,
+        57,
+        65,
+        73,
+        81
+      ],
+      "target_bars": [
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145
+      ]
+    },
+    {
+      "sample_id": "Track02069::96",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88
+      ],
+      "target_bars": [
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144,
+        152
+      ]
+    },
+    {
+      "sample_id": "Track02069::97",
+      "song_id": "Track02069",
+      "split": "test",
+      "shard": "Track02069.npz",
+      "context_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89
+      ],
+      "target_bars": [
+        97,
+        105,
+        113,
+        121,
+        129,
+        137,
+        145,
+        153
+      ]
+    },
+    {
+      "sample_id": "Track02074::48",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02074::49",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02074::56",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02074::57",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02074::64",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02074::65",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02074::72",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ],
+      "target_bars": [
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "sample_id": "Track02074::73",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02074::80",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "target_bars": [
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "sample_id": "Track02074::81",
+      "song_id": "Track02074",
+      "split": "test",
+      "shard": "Track02074.npz",
+      "context_bars": [
+        33,
+        41,
+        49,
+        57,
+        65,
+        73
+      ],
+      "target_bars": [
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129,
+        137
+      ]
+    },
+    {
+      "sample_id": "Track02081::48",
+      "song_id": "Track02081",
+      "split": "test",
+      "shard": "Track02081.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02081::49",
+      "song_id": "Track02081",
+      "split": "test",
+      "shard": "Track02081.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02081::56",
+      "song_id": "Track02081",
+      "split": "test",
+      "shard": "Track02081.npz",
+      "context_bars": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48
+      ],
+      "target_bars": [
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "sample_id": "Track02081::57",
+      "song_id": "Track02081",
+      "split": "test",
+      "shard": "Track02081.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02081::64",
+      "song_id": "Track02081",
+      "split": "test",
+      "shard": "Track02081.npz",
+      "context_bars": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "target_bars": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "sample_id": "Track02086::49",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    },
+    {
+      "sample_id": "Track02086::50",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42
+      ],
+      "target_bars": [
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106
+      ]
+    },
+    {
+      "sample_id": "Track02086::57",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        9,
+        17,
+        25,
+        33,
+        41,
+        49
+      ],
+      "target_bars": [
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113
+      ]
+    },
+    {
+      "sample_id": "Track02086::58",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        10,
+        18,
+        26,
+        34,
+        42,
+        50
+      ],
+      "target_bars": [
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114
+      ]
+    },
+    {
+      "sample_id": "Track02086::65",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "target_bars": [
+        65,
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121
+      ]
+    },
+    {
+      "sample_id": "Track02086::66",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        18,
+        26,
+        34,
+        42,
+        50,
+        58
+      ],
+      "target_bars": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122
+      ]
+    },
+    {
+      "sample_id": "Track02086::73",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        25,
+        33,
+        41,
+        49,
+        57,
+        65
+      ],
+      "target_bars": [
+        73,
+        81,
+        89,
+        97,
+        105,
+        113,
+        121,
+        129
+      ]
+    },
+    {
+      "sample_id": "Track02086::74",
+      "song_id": "Track02086",
+      "split": "test",
+      "shard": "Track02086.npz",
+      "context_bars": [
+        26,
+        34,
+        42,
+        50,
+        58,
+        66
+      ],
+      "target_bars": [
+        74,
+        82,
+        90,
+        98,
+        106,
+        114,
+        122,
+        130
+      ]
+    },
+    {
+      "sample_id": "Track02090::48",
+      "song_id": "Track02090",
+      "split": "test",
+      "shard": "Track02090.npz",
+      "context_bars": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "target_bars": [
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ]
+    },
+    {
+      "sample_id": "Track02090::49",
+      "song_id": "Track02090",
+      "split": "test",
+      "shard": "Track02090.npz",
+      "context_bars": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41
+      ],
+      "target_bars": [
+        49,
+        57,
+        65,
+        73,
+        81,
+        89,
+        97,
+        105
+      ]
+    }
+  ]
+}

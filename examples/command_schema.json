@@ -1,0 +1,14 @@
+{
+  "actions": [[0, 0, 0, 0, 0, 0, 0, 0]],
+  "history_tracks": [],
+  "guide_tracks": [
+    {"slot": 0, "role": 2, "program": 0, "is_drum": false, "scope_steps": [0, 128],
+     "notes": [
+       {"pitch": 60, "onset_step": 0, "offset_step": 8, "velocity": 80},
+       {"pitch": 64, "onset_step": 0, "offset_step": 8, "velocity": 80},
+       {"pitch": 67, "onset_step": 0, "offset_step": 8, "velocity": 80}
+     ]},
+    {"slot": 1, "role": 3, "program": 0, "is_drum": true, "scope_steps": [0, 128],
+     "notes": [{"pitch": 36, "onset_step": 4, "offset_step": 5, "velocity": 80}]}
+  ]
+}

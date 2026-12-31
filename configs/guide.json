@@ -1,0 +1,28 @@
+{
+  "branch": {
+    "tracks": 6,
+    "width": 128,
+    "heads": 4,
+    "center_guide": true,
+    "time_aligned": true,
+    "local_layout": [
+      48,
+      192
+    ]
+  },
+  "training": {
+    "seed": 7,
+    "updates": 80,
+    "batch_size": 2,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "objective_weights": {
+      "plan": 1.0,
+      "state": 0.5,
+      "notes": 0.1,
+      "guide": 0.1,
+      "background": 5.0
+    }
+  }
+}
